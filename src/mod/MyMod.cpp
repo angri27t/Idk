@@ -2,6 +2,8 @@
 
 #include "ll/api/mod/RegisterHelper.h"
 
+#include "AutoTotem.h"
+
 namespace my_mod {
 
 MyMod& MyMod::getInstance() {
@@ -24,6 +26,15 @@ bool MyMod::enable() {
 bool MyMod::disable() {
     getSelf().getLogger().debug("Disabling...");
     // Code for disabling the mod goes here.
+    return true;
+}
+
+bool MyMod::enable() {
+    getSelf().getLogger().debug("Enabling...");
+    
+    // Mengaktifkan fitur AutoTotem saat mod aktif
+    CustomMod::AutoTotem::setEnabled(true);
+
     return true;
 }
 
