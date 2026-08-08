@@ -12,14 +12,11 @@ bool AutoTotem::isEnabled() {
 
 void AutoTotem::onTick(void* player) {
     if (!enabled || !player) return;
-
-    // Panggil logika pemeriksaan totem setiap tick
     swapTotemToOffhand(player);
 }
 
 void AutoTotem::swapTotemToOffhand(void* player) {
-    // Logika C++ internal untuk menyuntikkan paket/swap slot offhand
-    // Memeriksa slot offhand dan memindahkan 'minecraft:totem_of_undying' dari inventory
+    (void)player; // Menghindari error unused-parameter
 }
 
 } // namespace CustomMod
