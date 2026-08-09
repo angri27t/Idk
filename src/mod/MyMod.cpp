@@ -32,7 +32,7 @@ bool MyMod::disable() {
 bool MyMod::enable() {
     getSelf().getLogger().debug("Enabling...");
     
-    // Mengaktifkan fitur AutoTotem saat mod aktif
+    // Hanya aktifkan status AutoTotem saat mod dimuat
     CustomMod::AutoTotem::setEnabled(true);
 
     return true;
